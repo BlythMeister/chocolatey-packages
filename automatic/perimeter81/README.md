@@ -1,4 +1,4 @@
-# <img src="https://raw.githubusercontent.com/BlythMeister/chocolatey-packages/master/icons/perimeter81.png" width="48" height="48"/> [perimeter81](https://chocolatey.org/packages/perimeter81)
+# <img src="https://cdn.jsdelivr.net/gh/BlythMeister/chocolatey-packages@master/icons/perimeter81.png" width="48" height="48"/> [perimeter81](https://chocolatey.org/packages/perimeter81)
 
 Perimeter 81 has been rebranded to Harmony SASE.
 

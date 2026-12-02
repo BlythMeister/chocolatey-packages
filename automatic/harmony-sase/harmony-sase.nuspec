@@ -17,7 +17,7 @@ This package no longer contains the installer. Instead, it pulls in the checkpoi
     <tags>harmony-sase networking</tags>
     <licenseUrl>https://support.perimeter81.com/docs/open-source-software-licenses-and-notices</licenseUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
-    <iconUrl>https://raw.githubusercontent.com/BlythMeister/chocolatey-packages/master/icons/harmony-sase.png</iconUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/BlythMeister/chocolatey-packages@master/icons/harmony-sase.png</iconUrl>
     <docsUrl>https://support.perimeter81.com/docs/</docsUrl>
     <releaseNotes>https://support.perimeter81.com/docs/windows-agent-release-notes</releaseNotes>
     <dependencies>

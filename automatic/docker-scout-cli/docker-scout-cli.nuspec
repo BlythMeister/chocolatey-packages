@@ -48,7 +48,7 @@ The package creates:
     <projectUrl>https://github.com/docker/scout-cli</projectUrl>
     <packageSourceUrl>https://github.com/BlythMeister/chocolatey-packages/tree/master/automatic/docker-scout-cli</packageSourceUrl>
     <docsUrl>https://docs.docker.com/scout/install/</docsUrl>
-    <iconUrl>https://raw.githubusercontent.com/BlythMeister/chocolatey-packages/master/icons/docker.png</iconUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/BlythMeister/chocolatey-packages@master/icons/docker.png</iconUrl>
     <releaseNotes>https://github.com/docker/scout-cli/releases</releaseNotes>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <tags>docker scout cli sbom security plugin build-agent user-profile</tags>
